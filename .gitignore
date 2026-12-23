@@ -1,0 +1,24 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Office lock/temp files, temporary and log files
+~$*
+~$*.docx
+~$*.doc
+*.tmp
+*.log
+
+# Local SQLite database and its service files (created by scripts/init_db.py + scripts/seed_demo.py)
+var/
+
+# Secrets and key material
+.env
+*.pem
+*.key

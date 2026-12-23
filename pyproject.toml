@@ -1,0 +1,5 @@
+[project]
+name = "tattoo-arm"
+version = "0.1.0"
+description = "АРМ тату-салона: данные, домен и сервисы"
+dependencies = ["PyQt6"]
